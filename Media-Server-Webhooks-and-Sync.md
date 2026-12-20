@@ -24,7 +24,7 @@ For bidirectional watch state sync (writeback), BingeSync requires your Plex aut
 3. In the info dialog, click **View XML** in the lower left corner.
 4. Look at the URL in your browser's address bar. The token is the string at the end of the URL following `?X-Plex-Token=`:
    ```
-   https://192-168-1-100...plex.direct:32400/library/metadata/12345?X-Plex-Token=abc123XYZ456
+   https://192-168-1-100...plex.direct:32400/library/metadata/12345?X-Plex-Token=<your_plex_token>
    ```
 5. Copy that token value and paste it into the **Plex API Token** field under **User Settings** $\rightarrow$ **Connected Services**.
 
